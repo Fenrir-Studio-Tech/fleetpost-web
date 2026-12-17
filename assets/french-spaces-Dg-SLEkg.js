@@ -1,0 +1,1 @@
+var e=e=>e.replace(/ ([?!:;»%$])/g,`\xA0$1`).replace(/« /g,`«\xA0`).replace(/(\d) ((?:h|min|s|j|k|M|Mo)\b)/g,`$1\xA0$2`).replace(/(\d\u00a0h) (\d\d)/g,`$1\xA0$2`);function t(n){return typeof n==`string`?e(n):typeof n==`function`?((...e)=>t(n(...e))):Array.isArray(n)?n.map(t):typeof n==`object`&&n?Object.fromEntries(Object.entries(n).map(([e,n])=>[e,t(n)])):n}export{t};
