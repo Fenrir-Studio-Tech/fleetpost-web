@@ -1,0 +1,1 @@
+import{g as e}from"./index-BMLvs6_2.js";import{l as t}from"./platforms-BDkXSyOC.js";import{n}from"./createLucideIcon-DPZ1GnP9.js";var r=n();function i({className:n,...i}){return(0,r.jsxs)(`span`,{role:`status`,"aria-label":e.loading,className:t(`mx-dots min-w-max shrink-0`,n),...i,children:[(0,r.jsx)(`i`,{}),(0,r.jsx)(`i`,{}),(0,r.jsx)(`i`,{})]})}export{i as t};

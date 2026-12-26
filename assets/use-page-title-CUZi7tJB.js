@@ -1,1 +1,0 @@
-import{F as e,R as t}from"./api-CmiemHEO.js";var n=t(e(),1);function r(e){(0,n.useEffect)(()=>{document.title=`${e} · FleetPost`},[e])}export{r as t};
